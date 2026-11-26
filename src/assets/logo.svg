@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="CarbonQi">
+  <defs>
+    <linearGradient id="cqGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D9FF6B"/>
+      <stop offset="0.5" stop-color="#C9F24D"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#cqGradient)"/>
+  <g fill="none" stroke="#0B0C0E" stroke-width="6" stroke-linecap="round">
+    <path d="M43.5 23.7A14.5 14.5 0 1 0 43.5 40.3"/>
+    <path d="M43.5 40.3L51.5 48.3"/>
+  </g>
+  <path d="M44 24C44.5 17.2 49 12.6 55.5 12C55 18.8 50.8 23.4 44 24Z" fill="#0B0C0E"/>
+</svg>

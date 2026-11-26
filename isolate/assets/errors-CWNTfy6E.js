@@ -1,0 +1,1 @@
+import{m as e}from"./index-DbaDb8kW.js";function o(a,t){if(a instanceof e){if(typeof a.data=="string")return a.data;if(a.data&&typeof a.data=="object"&&"message"in a.data&&typeof a.data.message=="string")return a.data.message}return a instanceof Error&&a.message&&!/Uncaught|Server Error|Request ID|ConvexError/.test(a.message)?a.message:t}export{o as e};
